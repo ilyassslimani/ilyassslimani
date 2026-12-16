@@ -23,6 +23,6 @@
 
 ### 📫 Connect with Me
 
-- **LinkedIn:** [linkedin.com/in/ilyass-slimani](https://www.linkedin.com/in/ilyass-slimani)
+- **LinkedIn:** [linkedin.com/in/ilyass-slimani](https://www.linkedin.com/in/ilyassslimani)
 - **Website:** [elyxstudio.store](https://elyxstudio.store/)
 - **Location:** Casablanca, Morocco
